@@ -1,0 +1,237 @@
+{"level":30,"time":"2026-04-30T20:07:40.405Z","pid":25172,"hostname":"AP1192902366071","msg":"Listening on 127.0.0.1:58234"}
+{"level":30,"time":"2026-04-30T20:07:40.791Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-04-30T20:07:42.014Z","pid":25172,"hostname":"AP1192902366071","msg":"Adding browser to stack: chromium, version: 147.0.7727.15"}
+{"level":30,"time":"2026-04-30T20:07:42.014Z","pid":25172,"hostname":"AP1192902366071","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-04-30T20:07:42.014Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-04-30T20:07:42.021Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-04-30T20:07:42.021Z","pid":25172,"hostname":"AP1192902366071","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b6fece16d6beb783695b1c2ad80695e1\"},\"name\":\"chromium\",\"id\":\"browser=bf3838f2-5916-4992-a08e-a43c4a39320c\",\"headless\":false}"}
+{"level":30,"time":"2026-04-30T20:07:42.036Z","pid":25172,"hostname":"AP1192902366071","msg":"Setting default timeout for context context=c40720d2-4fa3-4ae9-bda8-10380b7e031b to 30000"}
+{"level":30,"time":"2026-04-30T20:07:42.036Z","pid":25172,"hostname":"AP1192902366071","msg":"Changed active context: context=c40720d2-4fa3-4ae9-bda8-10380b7e031b"}
+{"level":30,"time":"2026-04-30T20:07:42.912Z","pid":25172,"hostname":"AP1192902366071","msg":"Video path: undefined"}
+{"level":30,"time":"2026-04-30T20:07:42.912Z","pid":25172,"hostname":"AP1192902366071","msg":"Changed active page"}
+{"level":30,"time":"2026-04-30T20:07:47.840Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method newPage"}
+{"level":30,"time":"2026-04-30T20:07:47.848Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-04-30T20:07:47.848Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with form h1 in page."}
+{"level":30,"time":"2026-04-30T20:07:47.877Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-04-30T20:07:47.884Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getText"}
+{"level":30,"time":"2026-04-30T20:07:47.884Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with form h1 in page."}
+{"level":30,"time":"2026-04-30T20:07:47.918Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved text for element form h1 containing Faça seu cadastro"}
+{"level":30,"time":"2026-04-30T20:07:47.918Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getText"}
+{"level":30,"time":"2026-04-30T20:07:47.927Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:47.927Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=name] in page."}
+{"level":30,"time":"2026-04-30T20:07:47.946Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:47.954Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:47.954Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=email] in page."}
+{"level":30,"time":"2026-04-30T20:07:47.970Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:47.975Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:47.975Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=cpf] in page."}
+{"level":30,"time":"2026-04-30T20:07:47.989Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:47.996Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:47.996Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=cep] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.009Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:48.018Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method click"}
+{"level":30,"time":"2026-04-30T20:07:48.018Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[type=button][value$=CEP] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.068Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method click"}
+{"level":30,"time":"2026-04-30T20:07:48.074Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.074Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.086Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.086Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.100Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.100Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.108Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.108Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.121Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.121Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.130Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.131Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.144Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.145Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.152Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.152Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.165Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.166Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.174Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.174Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.187Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.187Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.194Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.195Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.208Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.208Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.217Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.217Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.231Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.231Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.239Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.239Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.253Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.253Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.264Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.264Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.277Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.277Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.285Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.286Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.299Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.300Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.307Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.307Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.320Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.320Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.331Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.331Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.344Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.344Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.353Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.353Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.366Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.366Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.374Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.374Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.387Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.387Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.396Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.396Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.409Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.409Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.419Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.419Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.432Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.432Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.439Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.439Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.452Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.452Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.459Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.459Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.472Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.472Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.481Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.481Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.494Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.494Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.502Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.503Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.515Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.515Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.519Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.519Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.532Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.532Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.538Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.538Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.550Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.550Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.555Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.555Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.568Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.568Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.572Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.572Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.585Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.585Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.589Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.590Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.601Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.601Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.606Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.606Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.618Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.618Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.623Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.623Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.636Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.636Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.640Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.640Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.653Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.653Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.657Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.657Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.669Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.669Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.674Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.674Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.686Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.686Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.691Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.691Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.703Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.703Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.710Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.710Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.724Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.724Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.731Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.731Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.745Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.745Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.753Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.753Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.765Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.765Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.770Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.770Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.783Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.783Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.787Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.787Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.799Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.799Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.804Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.804Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.816Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.816Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.822Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.822Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.834Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.834Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.840Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing "}
+{"level":30,"time":"2026-04-30T20:07:48.840Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.854Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.854Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressStreet] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.868Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressStreet] containing Avenida Alfredo Lisboa"}
+{"level":30,"time":"2026-04-30T20:07:48.868Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.873Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.874Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressDistrict] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.883Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressDistrict] containing Recife"}
+{"level":30,"time":"2026-04-30T20:07:48.883Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.889Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.889Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressCityUf] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.899Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved dom property for element css=input[name=addressCityUf] containing Recife/PE"}
+{"level":30,"time":"2026-04-30T20:07:48.899Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-04-30T20:07:48.905Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:48.905Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressNumber] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.920Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:48.925Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:48.925Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[name=addressDetails] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.938Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-30T20:07:48.946Z","pid":25172,"hostname":"AP1192902366071","msg":"Reading multiplepart uploadFileBySelector"}
+{"level":30,"time":"2026-04-30T20:07:48.947Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=input[type=file] in page."}
+{"level":30,"time":"2026-04-30T20:07:48.947Z","pid":25172,"hostname":"AP1192902366071","msg":"Uploading file(s) C:\\c\\QAx\\projects\\walkdog-robot\\toretto.jpg to css=input[type=file]"}
+{"level":30,"time":"2026-04-30T20:07:48.976Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method click"}
+{"level":30,"time":"2026-04-30T20:07:48.976Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=.button-register in page."}
+{"level":30,"time":"2026-04-30T20:07:49.010Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method click"}
+{"level":30,"time":"2026-04-30T20:07:49.017Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-04-30T20:07:49.017Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=.swal2-html-container in page."}
+{"level":30,"time":"2026-04-30T20:07:50.349Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-04-30T20:07:50.355Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getText"}
+{"level":30,"time":"2026-04-30T20:07:50.355Z","pid":25172,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with css=.swal2-html-container in page."}
+{"level":30,"time":"2026-04-30T20:07:50.365Z","pid":25172,"hostname":"AP1192902366071","msg":"Retrieved text for element css=.swal2-html-container containing Recebemos o seu cadastro e em breve retornaremos o contato."}
+{"level":30,"time":"2026-04-30T20:07:50.365Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getText"}
+{"level":30,"time":"2026-04-30T20:08:00.376Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.379Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.380Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.381Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.382Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.382Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.386Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.387Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.389Z","pid":25172,"hostname":"AP1192902366071","msg":"Changed active context: context=c40720d2-4fa3-4ae9-bda8-10380b7e031b"}
+{"level":30,"time":"2026-04-30T20:08:00.389Z","pid":25172,"hostname":"AP1192902366071","msg":"Changing current active page: page=08180be9-13ae-425b-aaac-d2a52823a84d"}
+{"level":30,"time":"2026-04-30T20:08:00.389Z","pid":25172,"hostname":"AP1192902366071","msg":"Changed active page"}
+{"level":30,"time":"2026-04-30T20:08:00.393Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-04-30T20:08:00.410Z","pid":25172,"hostname":"AP1192902366071","msg":"Removed page=2bed2a22-1bb7-47d5-9cae-18822698b8aa from context=c40720d2-4fa3-4ae9-bda8-10380b7e031b page stack"}
+{"level":30,"time":"2026-04-30T20:08:00.412Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-04-30T20:08:00.424Z","pid":25172,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-30T20:08:00.424Z","pid":25172,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
