@@ -1,39 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.2 (Python 3.12.0 on win32)" generated="2026-04-24T11:14:19.307702" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.2 (Python 3.12.0 on win32)" generated="2026-04-30T10:51:22.547488" rpa="false" schemaversion="5">
 <suite id="s1" name="Signup" source="C:\c\QAx\projects\walkdog-robot\signup.robot">
 <test id="s1-t1" name="Conseguir cadastrar um novo Dog Walker" line="8">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-04-30T10:51:22.913638" level="INFO">${name} = João Felipe</msg>
+<var>${name}</var>
+<arg>João Felipe</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-04-30T10:51:22.913638" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-04-30T10:51:22.914640" level="INFO">${email} = joaosilva@gmail.com</msg>
+<var>${email}</var>
+<arg>joaosilva@gmail.com</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-04-30T10:51:22.914640" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-04-30T10:51:22.916144" level="INFO">${cpf} = 000.000.141-41</msg>
+<var>${cpf}</var>
+<arg>000.000.141-41</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-04-30T10:51:22.916144" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-04-30T10:51:22.917149" level="INFO">${cep} = 50670260</msg>
+<var>${cep}</var>
+<arg>50670260</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-04-30T10:51:22.916144" elapsed="0.001005"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-04-30T10:51:22.917149" level="INFO">${addressNumber} = 1000</msg>
+<var>${addressNumber}</var>
+<arg>1000</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-04-30T10:51:22.917149" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-04-30T10:51:22.918148" level="INFO">${addressDetails} = Apt 29</msg>
+<var>${addressDetails}</var>
+<arg>Apt 29</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-04-30T10:51:22.918148" elapsed="0.000000"/>
+</kw>
 <kw name="New Browser" owner="Browser">
-<msg time="2026-04-24T11:14:19.679366" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\c\\QAx\\projects\\walkdog-robot\\logs\\browser\\traces\\temp\\9c9f40df-394c-41ab-a07e-7ba4c97f7792"}</msg>
-<msg time="2026-04-24T11:14:20.295376" level="INFO">Starting Browser process C:\Python312\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:62398</msg>
-<msg time="2026-04-24T11:14:23.176442" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\c\\QAx\\projects\\walkdog-robot\\logs\\browser\\traces\\temp\\9c9f40df-394c-41ab-a07e-7ba4c97f7792"}</msg>
+<msg time="2026-04-30T10:51:22.919150" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\c\\QAx\\projects\\walkdog-robot\\logs\\browser\\traces\\temp\\0f4d8d96-9cbd-4b7a-b95c-304204f30067"}</msg>
+<msg time="2026-04-30T10:51:26.127383" level="INFO">Starting Browser process C:\Python312\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:60249</msg>
+<msg time="2026-04-30T10:51:29.179388" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\c\\QAx\\projects\\walkdog-robot\\logs\\browser\\traces\\temp\\0f4d8d96-9cbd-4b7a-b95c-304204f30067"}</msg>
 <arg>browser=chromium</arg>
 <arg>headless=False</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2026-04-24T11:14:19.678365" elapsed="3.498077"/>
+<status status="PASS" start="2026-04-30T10:51:22.918148" elapsed="6.261240"/>
 </kw>
 <kw name="New Page" owner="Browser">
-<msg time="2026-04-24T11:14:27.355637" level="INFO">Successfully initialized new page object and opened url: https://walkdog.vercel.app/signup</msg>
-<msg time="2026-04-24T11:14:27.355637" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<msg time="2026-04-30T10:51:33.903001" level="INFO">Successfully initialized new page object and opened url: https://walkdog.vercel.app/signup</msg>
+<msg time="2026-04-30T10:51:33.903001" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
 <arg>https://walkdog.vercel.app/signup</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-04-24T11:14:23.178729" elapsed="4.178169"/>
+<status status="PASS" start="2026-04-30T10:51:29.180389" elapsed="4.723612"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-04-24T11:14:27.394818" level="INFO">Waited for Element with selector form h1 at state visible</msg>
+<msg time="2026-04-30T10:51:33.933568" level="INFO">Waited for Element with selector form h1 at state visible</msg>
 <arg>form h1</arg>
 <arg>visible</arg>
 <arg>timeout=5000</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-04-24T11:14:27.356898" elapsed="0.037920"/>
+<status status="PASS" start="2026-04-30T10:51:33.904001" elapsed="0.029567"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2026-04-24T11:14:27.431201" level="INFO">Text: 'Faça seu cadastro'</msg>
+<msg time="2026-04-30T10:51:33.956374" level="INFO">Text: 'Faça seu cadastro'</msg>
 <arg>form h1</arg>
 <arg>equal</arg>
 <arg>Faça seu cadastro</arg>
@@ -41,21 +83,75 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2026-04-24T11:14:27.395839" elapsed="0.036355"/>
+<status status="PASS" start="2026-04-30T10:51:33.934579" elapsed="0.021795"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-30T10:51:33.956374" level="INFO">Fills the text 'João Felipe' in the given field.</msg>
+<arg>css=input[name=name]</arg>
+<arg>${name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-30T10:51:33.956374" elapsed="0.022290"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-30T10:51:33.980461" level="INFO">Fills the text 'joaosilva@gmail.com' in the given field.</msg>
+<arg>css=input[name=email]</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-30T10:51:33.978664" elapsed="0.029141"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-30T10:51:34.008813" level="INFO">Fills the text '000.000.141-41' in the given field.</msg>
+<arg>css=input[name=cpf]</arg>
+<arg>${cpf}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-30T10:51:34.007805" elapsed="0.016240"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-30T10:51:34.026051" level="INFO">Fills the text '50670260' in the given field.</msg>
+<arg>css=input[name=cep]</arg>
+<arg>${cep}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-30T10:51:34.024045" elapsed="0.016624"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-30T10:51:34.042335" level="INFO">Fills the text '1000' in the given field.</msg>
+<arg>css=input[name=addressNumber]</arg>
+<arg>${addressNumber}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-30T10:51:34.041204" elapsed="0.018024"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-30T10:51:34.060227" level="INFO">Fills the text 'Apt 29' in the given field.</msg>
+<arg>css=input[name=addressDetails]</arg>
+<arg>${addressDetails}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-30T10:51:34.059228" elapsed="0.014787"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-04-24T11:14:37.434349" level="INFO">Slept 10 seconds.</msg>
+<msg time="2026-04-30T10:51:44.075692" level="INFO">Slept 10 seconds.</msg>
 <arg>10</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-04-24T11:14:27.432194" elapsed="10.002155"/>
+<status status="PASS" start="2026-04-30T10:51:34.075010" elapsed="10.000682"/>
 </kw>
-<msg time="2026-04-24T11:14:37.458863" level="INFO">Switching context to context=4f377c9f-34cd-4617-852f-7c5aafdab85d in CURRENT</msg>
-<msg time="2026-04-24T11:14:37.474180" level="INFO">Successfully changed active context: context=4f377c9f-34cd-4617-852f-7c5aafdab85d</msg>
-<msg time="2026-04-24T11:14:37.503682" level="INFO">Successfully closed Context</msg>
-<status status="PASS" start="2026-04-24T11:14:19.677365" elapsed="17.756984"/>
+<msg time="2026-04-30T10:51:44.088186" level="INFO">Switching context to context=7788061a-ffb7-428c-977e-659d3e250ba4 in CURRENT</msg>
+<msg time="2026-04-30T10:51:44.093185" level="INFO">Successfully changed active context: context=7788061a-ffb7-428c-977e-659d3e250ba4</msg>
+<msg time="2026-04-30T10:51:44.112115" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-04-30T10:51:22.912637" elapsed="21.163597"/>
 </test>
 <doc>Suite de cadastro Dog Walker</doc>
-<status status="PASS" start="2026-04-24T11:14:19.308723" elapsed="18.195960"/>
+<status status="PASS" start="2026-04-30T10:51:22.550175" elapsed="21.561940"/>
 </suite>
 <statistics>
 <total>
