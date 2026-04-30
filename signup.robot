@@ -7,7 +7,7 @@ Library        Browser
 *** Test Cases ***
 Conseguir cadastrar um novo Dog Walker
 
-    ${name}               Set Variable     João Felipe
+    ${name}               Set Variable    João Felipe
     ${email}              Set Variable    joaosilva@gmail.com
     ${cpf}                Set Variable    000.000.141-41
     ${cep}                Set Variable    50670260
