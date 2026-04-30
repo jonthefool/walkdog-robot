@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.12.0 on win32)" generated="2026-04-24T11:14:19.307702" rpa="false" schemaversion="5">
+<suite id="s1" name="Signup" source="C:\c\QAx\projects\walkdog-robot\signup.robot">
+<test id="s1-t1" name="Conseguir cadastrar um novo Dog Walker" line="8">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-04-24T11:14:19.679366" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\c\\QAx\\projects\\walkdog-robot\\logs\\browser\\traces\\temp\\9c9f40df-394c-41ab-a07e-7ba4c97f7792"}</msg>
+<msg time="2026-04-24T11:14:20.295376" level="INFO">Starting Browser process C:\Python312\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:62398</msg>
+<msg time="2026-04-24T11:14:23.176442" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\c\\QAx\\projects\\walkdog-robot\\logs\\browser\\traces\\temp\\9c9f40df-394c-41ab-a07e-7ba4c97f7792"}</msg>
+<arg>browser=chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-04-24T11:14:19.678365" elapsed="3.498077"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-04-24T11:14:27.355637" level="INFO">Successfully initialized new page object and opened url: https://walkdog.vercel.app/signup</msg>
+<msg time="2026-04-24T11:14:27.355637" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>https://walkdog.vercel.app/signup</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-04-24T11:14:23.178729" elapsed="4.178169"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-04-24T11:14:27.394818" level="INFO">Waited for Element with selector form h1 at state visible</msg>
+<arg>form h1</arg>
+<arg>visible</arg>
+<arg>timeout=5000</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-04-24T11:14:27.356898" elapsed="0.037920"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-04-24T11:14:27.431201" level="INFO">Text: 'Faça seu cadastro'</msg>
+<arg>form h1</arg>
+<arg>equal</arg>
+<arg>Faça seu cadastro</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-24T11:14:27.395839" elapsed="0.036355"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-04-24T11:14:37.434349" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-04-24T11:14:27.432194" elapsed="10.002155"/>
+</kw>
+<msg time="2026-04-24T11:14:37.458863" level="INFO">Switching context to context=4f377c9f-34cd-4617-852f-7c5aafdab85d in CURRENT</msg>
+<msg time="2026-04-24T11:14:37.474180" level="INFO">Successfully changed active context: context=4f377c9f-34cd-4617-852f-7c5aafdab85d</msg>
+<msg time="2026-04-24T11:14:37.503682" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-04-24T11:14:19.677365" elapsed="17.756984"/>
+</test>
+<doc>Suite de cadastro Dog Walker</doc>
+<status status="PASS" start="2026-04-24T11:14:19.308723" elapsed="18.195960"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Signup" id="s1" pass="1" fail="0" skip="0">Signup</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

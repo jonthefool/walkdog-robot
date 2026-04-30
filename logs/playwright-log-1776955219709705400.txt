@@ -1,0 +1,52 @@
+{"level":30,"time":"2026-04-23T14:40:21.707Z","pid":33248,"hostname":"AP1192902366071","msg":"Listening on 127.0.0.1:61958"}
+{"level":30,"time":"2026-04-23T14:40:21.978Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-04-23T14:40:23.334Z","pid":33248,"hostname":"AP1192902366071","msg":"Adding browser to stack: chromium, version: 147.0.7727.15"}
+{"level":30,"time":"2026-04-23T14:40:23.335Z","pid":33248,"hostname":"AP1192902366071","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-04-23T14:40:23.335Z","pid":33248,"hostname":"AP1192902366071","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-04-23T14:40:23.363Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-04-23T14:40:23.364Z","pid":33248,"hostname":"AP1192902366071","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@d52a48d49bc2ab58444a22859c75430a\"},\"name\":\"chromium\",\"id\":\"browser=572099d7-305a-47ca-bd5c-1e8621559979\",\"headless\":false}"}
+{"level":30,"time":"2026-04-23T14:40:23.386Z","pid":33248,"hostname":"AP1192902366071","msg":"Setting default timeout for context context=411b1623-f7ca-4c75-943a-d50fe69a0631 to 10000"}
+{"level":30,"time":"2026-04-23T14:40:23.386Z","pid":33248,"hostname":"AP1192902366071","msg":"Changed active context: context=411b1623-f7ca-4c75-943a-d50fe69a0631"}
+{"level":30,"time":"2026-04-23T14:40:25.079Z","pid":33248,"hostname":"AP1192902366071","msg":"Video path: undefined"}
+{"level":30,"time":"2026-04-23T14:40:25.079Z","pid":33248,"hostname":"AP1192902366071","msg":"Changed active page"}
+{"level":30,"time":"2026-04-23T14:40:35.097Z","pid":33248,"hostname":"AP1192902366071","msg":"Error of node method  newPage"}
+================= Original suppressed error =================
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://walkdog.vercel.app/", waiting until "load"[22m
+
+    at newPage (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:9121:18)
+    at async PlaywrightServer.newPage (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:9702:26) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-04-23T14:40:35.105Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:7055:11)
+    at takeScreenshot (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:7189:3)
+    at PlaywrightServer.takeScreenshot (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:9702:32)
+    at Object.onReceiveHalfClose (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:521:24)
+    at endReadableNT (node:internal/streams/readable:1729:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-04-23T14:40:35.105Z","pid":33248,"hostname":"AP1192902366071","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-04-23T14:40:35.146Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.146Z","pid":33248,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.149Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.149Z","pid":33248,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.151Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.151Z","pid":33248,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.155Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.155Z","pid":33248,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.157Z","pid":33248,"hostname":"AP1192902366071","msg":"Changed active context: context=411b1623-f7ca-4c75-943a-d50fe69a0631"}
+{"level":30,"time":"2026-04-23T14:40:35.159Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-04-23T14:40:35.164Z","pid":33248,"hostname":"AP1192902366071","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-04-23T14:40:35.171Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.171Z","pid":33248,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:40:35.238Z","pid":33248,"hostname":"AP1192902366071","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-04-23T14:40:35.724Z","pid":33248,"hostname":"AP1192902366071","msg":"End of node method closeAllBrowsers"}

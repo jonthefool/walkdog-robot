@@ -1,0 +1,37 @@
+{"level":30,"time":"2026-04-24T14:14:21.540Z","pid":20220,"hostname":"AP1192902366071","msg":"Listening on 127.0.0.1:62398"}
+{"level":30,"time":"2026-04-24T14:14:21.886Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-04-24T14:14:23.169Z","pid":20220,"hostname":"AP1192902366071","msg":"Adding browser to stack: chromium, version: 147.0.7727.15"}
+{"level":30,"time":"2026-04-24T14:14:23.169Z","pid":20220,"hostname":"AP1192902366071","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-04-24T14:14:23.169Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-04-24T14:14:23.183Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-04-24T14:14:23.184Z","pid":20220,"hostname":"AP1192902366071","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@9206997b5eb09fa8e9cf924fb3535d7f\"},\"name\":\"chromium\",\"id\":\"browser=4513d33f-210f-4dd4-8560-87881b7d676a\",\"headless\":false}"}
+{"level":30,"time":"2026-04-24T14:14:23.205Z","pid":20220,"hostname":"AP1192902366071","msg":"Setting default timeout for context context=4f377c9f-34cd-4617-852f-7c5aafdab85d to 10000"}
+{"level":30,"time":"2026-04-24T14:14:23.205Z","pid":20220,"hostname":"AP1192902366071","msg":"Changed active context: context=4f377c9f-34cd-4617-852f-7c5aafdab85d"}
+{"level":30,"time":"2026-04-24T14:14:25.236Z","pid":20220,"hostname":"AP1192902366071","msg":"Video path: undefined"}
+{"level":30,"time":"2026-04-24T14:14:25.237Z","pid":20220,"hostname":"AP1192902366071","msg":"Changed active page"}
+{"level":30,"time":"2026-04-24T14:14:27.354Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method newPage"}
+{"level":30,"time":"2026-04-24T14:14:27.361Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-04-24T14:14:27.361Z","pid":20220,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with form h1 in page."}
+{"level":30,"time":"2026-04-24T14:14:27.393Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-04-24T14:14:27.399Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method getText"}
+{"level":30,"time":"2026-04-24T14:14:27.399Z","pid":20220,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with form h1 in page."}
+{"level":30,"time":"2026-04-24T14:14:27.430Z","pid":20220,"hostname":"AP1192902366071","msg":"Retrieved text for element form h1 containing Faça seu cadastro"}
+{"level":30,"time":"2026-04-24T14:14:27.430Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method getText"}
+{"level":30,"time":"2026-04-24T14:14:37.442Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.446Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.451Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.451Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.455Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.456Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.464Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.464Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.469Z","pid":20220,"hostname":"AP1192902366071","msg":"Changed active context: context=4f377c9f-34cd-4617-852f-7c5aafdab85d"}
+{"level":30,"time":"2026-04-24T14:14:37.469Z","pid":20220,"hostname":"AP1192902366071","msg":"Changing current active page: page=d3ceadb0-870c-457b-80a2-70d9e2ca8077"}
+{"level":30,"time":"2026-04-24T14:14:37.469Z","pid":20220,"hostname":"AP1192902366071","msg":"Changed active page"}
+{"level":30,"time":"2026-04-24T14:14:37.475Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-04-24T14:14:37.498Z","pid":20220,"hostname":"AP1192902366071","msg":"Removed page=ce385bfb-6865-405b-9449-dab1bfd39c67 from context=4f377c9f-34cd-4617-852f-7c5aafdab85d page stack"}
+{"level":30,"time":"2026-04-24T14:14:37.502Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-04-24T14:14:37.511Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.511Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-24T14:14:37.631Z","pid":20220,"hostname":"AP1192902366071","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-04-24T14:14:39.424Z","pid":20220,"hostname":"AP1192902366071","msg":"End of node method closeAllBrowsers"}

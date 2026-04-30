@@ -1,0 +1,62 @@
+{"level":30,"time":"2026-04-23T14:53:29.937Z","pid":29560,"hostname":"AP1192902366071","msg":"Listening on 127.0.0.1:62305"}
+{"level":30,"time":"2026-04-23T14:53:30.423Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-04-23T14:53:31.554Z","pid":29560,"hostname":"AP1192902366071","msg":"Adding browser to stack: chromium, version: 147.0.7727.15"}
+{"level":30,"time":"2026-04-23T14:53:31.555Z","pid":29560,"hostname":"AP1192902366071","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-04-23T14:53:31.555Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-04-23T14:53:31.586Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-04-23T14:53:31.587Z","pid":29560,"hostname":"AP1192902366071","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-04-23T14:53:31.587Z","pid":29560,"hostname":"AP1192902366071","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@61386bd0ce87df166212a79966d73963\"},\"name\":\"chromium\",\"id\":\"browser=070de2c6-8158-4cc1-a0e6-7c3fffce22a2\",\"headless\":false}"}
+{"level":30,"time":"2026-04-23T14:53:31.587Z","pid":29560,"hostname":"AP1192902366071","msg":"Trace file: "}
+{"level":30,"time":"2026-04-23T14:53:31.610Z","pid":29560,"hostname":"AP1192902366071","msg":"Setting default timeout for context context=b420334d-7d94-4f11-90e2-fe8c31677dab to 10000"}
+{"level":30,"time":"2026-04-23T14:53:31.610Z","pid":29560,"hostname":"AP1192902366071","msg":"Changed active context: context=b420334d-7d94-4f11-90e2-fe8c31677dab"}
+{"level":30,"time":"2026-04-23T14:53:31.610Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method newContext"}
+{"level":30,"time":"2026-04-23T14:53:31.626Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-04-23T14:53:31.626Z","pid":29560,"hostname":"AP1192902366071","msg":"currentBrowser: {\"_contextStack\":[{\"id\":\"context=b420334d-7d94-4f11-90e2-fe8c31677dab\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@d438b9ee3050a9666a7208ad24ef8df2\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@61386bd0ce87df166212a79966d73963\"},\"name\":\"chromium\",\"id\":\"browser=070de2c6-8158-4cc1-a0e6-7c3fffce22a2\",\"headless\":false}"}
+{"level":30,"time":"2026-04-23T14:53:33.013Z","pid":29560,"hostname":"AP1192902366071","msg":"Video path: undefined"}
+{"level":30,"time":"2026-04-23T14:53:33.013Z","pid":29560,"hostname":"AP1192902366071","msg":"Changed active page"}
+{"level":30,"time":"2026-04-23T14:53:45.931Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method newPage"}
+{"level":30,"time":"2026-04-23T14:53:45.937Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-04-23T14:53:45.937Z","pid":29560,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with h1 in page."}
+{"level":30,"time":"2026-04-23T14:53:45.969Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-04-23T14:53:45.975Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method getText"}
+{"level":30,"time":"2026-04-23T14:53:45.975Z","pid":29560,"hostname":"AP1192902366071","msg":"Strict mode is enabled, find Locator with h1 in page."}
+{"level":30,"time":"2026-04-23T14:53:46.009Z","pid":29560,"hostname":"AP1192902366071","msg":"Retrieved text for element h1 containing Cuidado e diversão em cada passo"}
+{"level":30,"time":"2026-04-23T14:53:46.009Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method getText"}
+{"level":30,"time":"2026-04-23T14:53:46.018Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-04-23T14:53:46.018Z","pid":29560,"hostname":"AP1192902366071","Take screenshot with options: ":{"path":"C:\\c\\QAx\\projects\\walkdog-robot\\logs\\browser\\screenshot\\robotframework-browser-screenshot-1.png","fileType":"png","fullPage":false,"timeout":30000,"omitBackground":false}}
+{"level":30,"time":"2026-04-23T14:53:46.069Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-04-23T14:53:46.076Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2026-04-23T14:53:46.095Z","pid":29560,"hostname":"AP1192902366071","msg":"Removed page=30cc2346-a2b8-4d0b-8b64-121fe59ffa05 from context=b420334d-7d94-4f11-90e2-fe8c31677dab page stack"}
+{"level":30,"time":"2026-04-23T14:53:46.540Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:8777:13)
+    at PlaywrightServer.getActiveBrowser (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:9689:52)
+    at PlaywrightServer.setTimeout (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:9887:56)
+    at Object.onReceiveHalfClose (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:521:24)
+    at endReadableNT (node:internal/streams/readable:1729:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-04-23T14:53:46.562Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:53:46.562Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:8777:13)
+    at PlaywrightServer.getActiveBrowser (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:9689:52)
+    at PlaywrightServer.setTimeout (C:\Python312\Lib\site-packages\Browser\wrapper\index.js:9887:56)
+    at Object.onReceiveHalfClose (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:521:24)
+    at endReadableNT (node:internal/streams/readable:1729:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-04-23T14:53:46.567Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:53:46.567Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-23T14:53:48.538Z","pid":29560,"hostname":"AP1192902366071","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-04-23T14:53:48.538Z","pid":29560,"hostname":"AP1192902366071","msg":"End of node method closeAllBrowsers"}
